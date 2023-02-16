@@ -1,0 +1,3 @@
+## 1. trending(pagenumber,sort)
+This code defines a function called trending that reads in the requested page number and an optional sort value. If no value is provided for the sort parameter then that portion of the code is skipped. If a value is present, the code will check to make sure the value is a valid integer before proceeding. If the value is not a valid integer then the code will return an error message.
+The code then recalculates the start and total number of items to return based on the page number and row count. Finally, the code will read from the products database with the requested fields and sort order (if provided). Once the response is received, it is checked for errors before being returned.
